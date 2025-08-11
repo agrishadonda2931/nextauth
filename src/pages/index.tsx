@@ -21,7 +21,8 @@ export default function Home() {
       ) : (
         <main className={styles.main}>
           <div className={styles.header}>
-            <h4>Signed in as {session.user.name}</h4>
+           <h4>Signed in as {session?.user?.name}</h4>
+
             <button onClick={() => signOut()}>Sign out</button>
           </div>
           <h1 className={styles.title}>My Blog</h1>
