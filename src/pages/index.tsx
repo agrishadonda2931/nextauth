@@ -51,6 +51,12 @@ export default function Home() {
                 width={300}
                 height={200}
               />
+                <Image
+                src="/pasted image 0.png"
+                alt="blog1"
+                width={900}
+                height={800}
+              />
               <div className={styles.blogCardContent}>
                 <h2>Django Full Course</h2>
                 <p>
